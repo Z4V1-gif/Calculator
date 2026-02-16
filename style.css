@@ -27,9 +27,14 @@
 
 .calculator-list {
   display: flex;
-  background-color: blue;
+  flex-direction: column;
+  border: 1px solid black;
   max-width: 20rem;
+  overflow-y: auto; /*Scrollbalken entsteht bei voller Liste */
   max-height: 500px;
+  padding: 10px;
+  font-family: monospace;
+  font-size: 20px;
 }
 
 .calculator-button {
